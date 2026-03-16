@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on **YOLO-based Detection of PCB Circuit Error**
 
-- 📫 How to reach me **not.thing.n3@gmail.com**
+- 📫 How to reach me **hung.bui3@sotatek.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
